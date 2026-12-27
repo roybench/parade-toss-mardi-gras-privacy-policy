@@ -1,7 +1,7 @@
 # Parade Toss: Mardi Gras Privacy Policy
 
 **Developer** — Roy Raedisch  
-**Effective date** — December 26, 2026
+**Effective date** — December 27, 2026
 
 Parade Toss: Mardi Gras is free to download on iPhone and iPad. An optional one-time Full Game Upgrade unlocks additional features. The developer does not collect personal data through the game. The game has no ads, tracking, developer-operated analytics, separate game accounts or developer-operated gameplay servers.
 
@@ -17,7 +17,7 @@ Nearby Play connects two devices on the same Wi-Fi network. Your device asks for
 
 If you’re already signed in to Game Center, the other player can see your Game Center display name. Otherwise, they see a generic device type such as “iPhone” or “iPad.” The devices exchange live match information, including roles, timing, in-game positions, throws, souvenir types, catches, and scores. The developer does not receive these match messages, and the game keeps no Nearby match history.
 
-The devices also exchange outfit selections and information about which game features are enabled, such as parade length and Signature Toss. This can reveal whether the full game is unlocked. The game does not send purchase receipts or payment details to other players. Nearby Play uses a separate private pairing code to authenticate the devices and TLS encryption to protect match messages over Wi-Fi. The game does not advertise the private code on the network. Share it only with the player you want to join.
+The devices also exchange outfit selections and information about which game features are enabled, such as parade length and Signature Toss. This can reveal whether the full game is unlocked. The game does not send purchase receipts or payment details to other players. Nearby Play uses TLS encryption to protect match messages over Wi-Fi. Both devices display a six-digit number. Compare the screens and tap Confirm only if the numbers match. Both players must confirm before the game shares player details or starts a match.
 
 You can revoke Local Network permission for Parade Toss in your device’s **Settings → Privacy & Security → Local Network**.
 
