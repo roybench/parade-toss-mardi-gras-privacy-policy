@@ -13,11 +13,11 @@ The developer does not receive these saved records. Parade Toss does not sync th
 
 ## Nearby Play
 
-Nearby Play connects two devices on the same Wi-Fi network. Your device asks for Local Network permission when you first try to host or find a match. The host makes a temporary match code visible on the local network so the other player can find the game. Game Center sign-in is optional.
+Nearby Play connects two devices on the same Wi-Fi network. Your device asks for Local Network permission when you first try to host or find a match. The host makes a temporary match name visible on the local network so the other player can find the game. Game Center sign-in is optional.
 
 If you’re already signed in to Game Center, the other player can see your Game Center display name. Otherwise, they see a generic device type such as “iPhone” or “iPad.” The devices exchange live match information, including roles, timing, in-game positions, throws, souvenir types, catches, and scores. The developer does not receive these match messages, and the game keeps no Nearby match history.
 
-The devices also exchange outfit selections and information about which game features are enabled, such as parade length and Signature Toss. This can reveal whether the full game is unlocked. The game does not send purchase receipts or payment details to other players. Nearby Play uses a direct Wi-Fi connection without additional encryption by the game. Use a trusted network and play with people you trust.
+The devices also exchange outfit selections and information about which game features are enabled, such as parade length and Signature Toss. This can reveal whether the full game is unlocked. The game does not send purchase receipts or payment details to other players. Nearby Play uses a separate private pairing code to authenticate the devices and TLS encryption to protect match messages over Wi-Fi. The game does not advertise the private code on the network. Share it only with the player you want to join.
 
 You can revoke Local Network permission for Parade Toss in your device’s **Settings → Privacy & Security → Local Network**.
 
