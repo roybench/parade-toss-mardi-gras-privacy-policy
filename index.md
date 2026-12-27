@@ -1,17 +1,15 @@
 # Parade Toss: Mardi Gras Privacy Policy
 
 **Developer** — Roy Raedisch  
-**Effective date** — December 2, 2026
+**Effective date** — December 26, 2026
 
-Parade Toss: Mardi Gras is a paid game for iPhone and iPad. The developer collects no user data through the game. The game has no ads, tracking, in-app analytics, developer-managed accounts, or developer-operated gameplay servers.
+Parade Toss: Mardi Gras is free to download on iPhone and iPad. An optional one-time Full Game Upgrade unlocks additional features. The developer does not collect personal data through the game. The game has no ads, tracking, developer-operated analytics, separate game accounts or developer-operated gameplay servers.
 
-## Solo play and saved progress
+## Single Player and saved progress
 
-You can play Solo offline without signing in to Game Center or granting Local Network access.
+You can play Single Player offline without signing in to Game Center or granting Local Network access. The game saves best scores, including Endless Parade scores, graphics and music settings, the next catcher appearance, wardrobe selections, saved custom parade lineups and your Souvenir Album on your device. Your own confirmed catches in Single Player, Nearby Play and Online Play can add album entries.
 
-The game saves your best scores for each Solo mode, your graphics and parade music settings, and a setting that rotates your Solo catcher’s appearance. The Souvenir Album records which souvenirs you caught and which floats they came from. Your own confirmed catches in Solo, Nearby Play, and Online Play can add entries to the souvenir album.
-
-These records are stored on your device. The developer does not receive them. The game does not sync them across devices or submit Solo scores to Game Center leaderboards. Apple’s device backups may include these records, depending on your backup settings. You can learn more in [Apple’s guide to iCloud Backup](https://support.apple.com/en-us/108770).
+The developer does not receive these saved records. Parade Toss does not sync them across devices or submit Single Player scores to Game Center leaderboards. Your device backups may include them, depending on your Apple backup settings. In multiplayer, other players can see the outfit you use for the match. You can learn more in [Apple’s guide to iCloud Backup](https://support.apple.com/en-us/108770).
 
 ## Nearby Play
 
@@ -19,11 +17,13 @@ Nearby Play connects two devices on the same Wi-Fi network. Your device asks for
 
 If you’re already signed in to Game Center, the other player can see your Game Center display name. Otherwise, they see a generic device type such as “iPhone” or “iPad.” The devices exchange live match information, including roles, timing, in-game positions, throws, souvenir types, catches, and scores. The developer does not receive these match messages, and the game keeps no Nearby match history.
 
+The devices also exchange outfit selections and information about which game features are enabled, such as parade length and Signature Toss. This can reveal whether the full game is unlocked. The game does not send purchase receipts or payment details to other players. Nearby Play uses a direct Wi-Fi connection without additional encryption by the game. Use a trusted network and play with people you trust.
+
 You can revoke Local Network permission for Parade Toss in your device’s **Settings → Privacy & Security → Local Network**.
 
 ## Online Play and Apple Game Center
 
-The game checks Game Center availability when it opens. Online Play requires internet access and Game Center sign-in. Apple handles sign-in, Quick Match, and invitations. The developer does not receive your Apple Account credentials.
+The game uses Game Center to check sign-in and multiplayer availability when it opens. Online Play requires the Full Game Upgrade, internet access and Game Center sign-in. Match information includes selected outfits and enabled gameplay features. Other players do not receive your purchase receipts or payment details. Apple handles sign-in, Quick Match, and invitations. The developer does not receive your Apple Account credentials.
 
 The game displays players’ Game Center names and uses Game Center player identifiers to tell players apart during a match. Players’ devices exchange live match information through Game Center, including roles, timing, in-game positions, throws, souvenir types, catches, scores, and rematch status. The game clears the player list and match state when you leave. Souvenirs you caught can remain in your local souvenir album.
 
@@ -31,7 +31,7 @@ Apple handles Game Center information under its own privacy practices. Apple may
 
 ## App Store purchases and diagnostics
 
-Apple processes your App Store purchase. The developer does not receive your payment card details.
+Apple processes the optional Full Game Upgrade through the App Store. The game uses Apple’s StoreKit on your device to display pricing and verify whether you have access, including when you restore the upgrade or Apple reports a refund or revocation. The developer does not receive your payment card details or operate a server to collect your purchase history.
 
 If you choose to share app usage and diagnostics with developers in your device settings, Apple may make usage summaries or crash reports available to Roy Raedisch. Parade Toss does not send its own analytics or crash reports.
 
@@ -47,7 +47,7 @@ If you contact support, the developer uses your email address and the informatio
 
 ## Deleting saved game data
 
-To remove your saved scores, settings, and album entries from your device, choose **Delete App**. You can manage copies in existing backups through your device’s backup settings. For information held by Apple, use [Apple’s privacy controls](https://www.apple.com/legal/privacy/).
+Choose **Delete App** to remove the game’s local scores, settings, saved parades, wardrobe selections and album entries from this device. Deleting the app does not cancel your purchase or erase Apple’s transaction records. **Restore Purchases** can recover an eligible upgrade. It does not restore deleted local progress. You can manage copies in existing backups through your device’s backup settings. For information held by Apple, use [Apple’s privacy controls](https://www.apple.com/legal/privacy/).
 
 ## This privacy policy website
 
